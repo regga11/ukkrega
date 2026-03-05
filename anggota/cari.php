@@ -18,6 +18,8 @@ foreach($data_buku as $buku){
     <div class="col-md-3">
         <div class="card shadow-sm p-3">
             <h5><?= $buku['judul_buku'] ?></h5>
+            <img src="../uploads/<?= !empty($buku['image']) ? $buku['image'] : 'no-image.png'; ?>"
+                         class="img-fluid mb-3">
             <p><strong>Pengarang :</strong> <?= $buku['pengarang'] ?></p>
             <p><strong>Penerbit :</strong> <?= $buku['penerbit'] ?></p>
             <p><strong>Diterbitkan tahun :</strong> <?= $buku['tahun_terbit'] ?></p>

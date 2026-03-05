@@ -47,7 +47,7 @@ if(empty($_SESSION['id_anggota'])){
 
     <h5>Selamat Datang <?= $_SESSION['nama_anggota']; ?> 👋</h5>
 
-    <form action="" method="post">
+    <form action="?halaman=cari" method="post">
         <label class="text-muted">Yuk Cari Judul Buku</label>
         <input type="text" name="kunci" class="form-control mb-2" required placeholder="Masukan Judul Buku">
         <button type="submit" class="btn btn-primary">🔎 Cari</button>
@@ -55,7 +55,6 @@ if(empty($_SESSION['id_anggota'])){
 
     </div>
 
-    <!-- DAFTAR PEMINJAMAN -->
     <h4>Daftar Peminjaman Buku</h4>
     <table class="table table-bordered">
         <tr>
@@ -91,7 +90,6 @@ if(empty($_SESSION['id_anggota'])){
         <?php } ?>
     </table>
 
-    <!-- DAFTAR BUKU -->
     <h4>Daftar Buku</h4>
     <div class="row">
         <?php
